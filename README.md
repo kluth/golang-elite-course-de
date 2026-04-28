@@ -1,20 +1,18 @@
-# Elite Go Systems Architect Kurs
+# Level 5: level5
 
-## 🌍 Available Languages
-- 🇬🇧 [English](https://github.com/kluth/golang-elite-course)
-- 🇩🇪 [Deutsch](https://github.com/kluth/golang-elite-course-de)
-- 🇳🇱 [Nederlands](https://github.com/kluth/golang-elite-course-nl)
-- 🇮🇹 [Italiano](https://github.com/kluth/golang-elite-course-it)
-- 🇸🇪 [Svenska](https://github.com/kluth/golang-elite-course-sv)
-- 🇹🇷 [Türkçe](https://github.com/kluth/golang-elite-course-tr)
+Hagen von Tronje versteckt sich in der Map! Nutze comma-ok.
 
-Voraussetzungen:
-- **Go**: Version 1.22+
-- **Git**
+### 📝 Zusammenfassung
+Map-Sicherheit.
 
-Wie man anfängt:
-1. Checke den ersten Branch aus:
-   ```bash
-   git checkout e1973dc3e7dc82e3
-   ```
-2. Lies die `README.md`.
+### ⌨️ Syntax-Hilfe
+`v, ok := m[k]`
+
+### 📚 Beste Lernquellen
+- [Go Blog: Maps](https://blog.golang.org/maps)
+- [Go by Example: Maps](https://gobyexample.com/maps)
+
+## Instructions
+1. Open `assignment.go`.
+2. Implement the task.
+3. `go test -v .`

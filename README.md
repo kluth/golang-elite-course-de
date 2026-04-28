@@ -1,20 +1,18 @@
-# Elite Go Systems Architect Kurs
+# Level 1: level1
 
-## 🌍 Available Languages
-- 🇬🇧 [English](https://github.com/kluth/golang-elite-course)
-- 🇩🇪 [Deutsch](https://github.com/kluth/golang-elite-course-de)
-- 🇳🇱 [Nederlands](https://github.com/kluth/golang-elite-course-nl)
-- 🇮🇹 [Italiano](https://github.com/kluth/golang-elite-course-it)
-- 🇸🇪 [Svenska](https://github.com/kluth/golang-elite-course-sv)
-- 🇹🇷 [Türkçe](https://github.com/kluth/golang-elite-course-tr)
+Willkommen in der Zwergenschmiede der Nibelungen! TDD ist Pflicht.
 
-Voraussetzungen:
-- **Go**: Version 1.22+
-- **Git**
+### 📝 Zusammenfassung
+TDD Grundlagen in Go.
 
-Wie man anfängt:
-1. Checke den ersten Branch aus:
-   ```bash
-   git checkout e1973dc3e7dc82e3
-   ```
-2. Lies die `README.md`.
+### ⌨️ Syntax-Hilfe
+`func Name(a, b int) int`
+
+### 📚 Beste Lernquellen
+- [Learn Go with Tests: Hello World](https://quii.gitbook.io/learn-go-with-tests/go-fundamentals/hello-world)
+- [Go by Example: Functions](https://gobyexample.com/functions)
+
+## Instructions
+1. Open `assignment.go`.
+2. Implement the task.
+3. `go test -v .`

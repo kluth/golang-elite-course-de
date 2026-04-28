@@ -1,20 +1,18 @@
-# Elite Go Systems Architect Kurs
+# Level 11: level11
 
-## 🌍 Available Languages
-- 🇬🇧 [English](https://github.com/kluth/golang-elite-course)
-- 🇩🇪 [Deutsch](https://github.com/kluth/golang-elite-course-de)
-- 🇳🇱 [Nederlands](https://github.com/kluth/golang-elite-course-nl)
-- 🇮🇹 [Italiano](https://github.com/kluth/golang-elite-course-it)
-- 🇸🇪 [Svenska](https://github.com/kluth/golang-elite-course-sv)
-- 🇹🇷 [Türkçe](https://github.com/kluth/golang-elite-course-tr)
+Das Auge Odins sieht alles! Erschaffe einen Singleton-Wächter.
 
-Voraussetzungen:
-- **Go**: Version 1.22+
-- **Git**
+### 📝 Zusammenfassung
+Singletons.
 
-Wie man anfängt:
-1. Checke den ersten Branch aus:
-   ```bash
-   git checkout e1973dc3e7dc82e3
-   ```
-2. Lies die `README.md`.
+### ⌨️ Syntax-Hilfe
+`sync.Once`
+
+### 📚 Beste Lernquellen
+- [Singleton](https://refactoring.guru/design-patterns/singleton/go/example)
+- [Prototype](https://refactoring.guru/design-patterns/prototype/go/example)
+
+## Instructions
+1. Open `assignment.go`.
+2. Implement the task.
+3. `go test -v .`

@@ -1,20 +1,18 @@
-# Elite Go Systems Architect Kurs
+# Level 2: level2
 
-## 🌍 Available Languages
-- 🇬🇧 [English](https://github.com/kluth/golang-elite-course)
-- 🇩🇪 [Deutsch](https://github.com/kluth/golang-elite-course-de)
-- 🇳🇱 [Nederlands](https://github.com/kluth/golang-elite-course-nl)
-- 🇮🇹 [Italiano](https://github.com/kluth/golang-elite-course-it)
-- 🇸🇪 [Svenska](https://github.com/kluth/golang-elite-course-sv)
-- 🇹🇷 [Türkçe](https://github.com/kluth/golang-elite-course-tr)
+Der Drache Fafnir nähert sich! Nutze Table-Driven Tests.
 
-Voraussetzungen:
-- **Go**: Version 1.22+
-- **Git**
+### 📝 Zusammenfassung
+Table-Driven Tests.
 
-Wie man anfängt:
-1. Checke den ersten Branch aus:
-   ```bash
-   git checkout e1973dc3e7dc82e3
-   ```
-2. Lies die `README.md`.
+### ⌨️ Syntax-Hilfe
+`tests := []struct{...}{...}`
+
+### 📚 Beste Lernquellen
+- [Go Wiki: TableDrivenTests](https://github.com/golang/go/wiki/TableDrivenTests)
+- [Learn Go with Tests: Integers](https://quii.gitbook.io/learn-go-with-tests/go-fundamentals/integers)
+
+## Instructions
+1. Open `assignment.go`.
+2. Implement the task.
+3. `go test -v .`

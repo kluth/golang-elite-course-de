@@ -1,20 +1,18 @@
-# Elite Go Systems Architect Kurs
+# Level 4: level4
 
-## 🌍 Available Languages
-- 🇬🇧 [English](https://github.com/kluth/golang-elite-course)
-- 🇩🇪 [Deutsch](https://github.com/kluth/golang-elite-course-de)
-- 🇳🇱 [Nederlands](https://github.com/kluth/golang-elite-course-nl)
-- 🇮🇹 [Italiano](https://github.com/kluth/golang-elite-course-it)
-- 🇸🇪 [Svenska](https://github.com/kluth/golang-elite-course-sv)
-- 🇹🇷 [Türkçe](https://github.com/kluth/golang-elite-course-tr)
+Das Schwert Balmung muss geklont werden! Slices kopieren.
 
-Voraussetzungen:
-- **Go**: Version 1.22+
-- **Git**
+### 📝 Zusammenfassung
+Slice-Interna.
 
-Wie man anfängt:
-1. Checke den ersten Branch aus:
-   ```bash
-   git checkout e1973dc3e7dc82e3
-   ```
-2. Lies die `README.md`.
+### ⌨️ Syntax-Hilfe
+`copy(ziel, quelle)`
+
+### 📚 Beste Lernquellen
+- [Go Blog: Slices](https://blog.golang.org/slices-intro)
+- [Go by Example: Slices](https://gobyexample.com/slices)
+
+## Instructions
+1. Open `assignment.go`.
+2. Implement the task.
+3. `go test -v .`
